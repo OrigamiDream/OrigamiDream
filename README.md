@@ -34,7 +34,7 @@
 ## Toys
 - `2022.06 ~ 2023.05`: [gato](https://github.com/OrigamiDream/gato) - Unofficial Gato: A Generalist Agent
 - `2022.05 ~ Present`: [homebridge-coway](https://github.com/OrigamiDream/homebridge-coway) - Homebridge plugin for Coway purifier devices
-- `2021.01 ~ Present`: [homebridge-daelim-smarthome](https://github.com/OrigamiDream/homebridge-daelim-smarthome) - Homebridge plugin for HomeKit-unsupported Daelim apartments
+- `2021.01 ~ Present`: [homebridge-daelim-smarthome](https://github.com/OrigamiDream/homebridge-daelim-smarthome) - Unified Homebridge plugin for DL E&C buildings
 - `2019.11 ~ 2023.10`: [Naver-Dark](https://github.com/DarkenPages/Naver-Dark) - Dark mode for NAVER
 - `2023.05 ~ 2023.05`: [flowchain](https://github.com/OrigamiDream/flowchain) - Method Chaining Extension for TensorFlow
 - `2023.03 ~ 2023.05`: [adam-lr-decay](https://github.com/OrigamiDream/adam-lr-decay) - Adam Optimizer with Layer-wise LR Decay
