@@ -6,7 +6,7 @@
 
 📖 I have developed sLLMs which are specialized in Medicine, and **outperformed ChatGPT**.
 
-😎 I am a **Moderator with Helpful Medal** on the Largest [TensorFlow Discord](https://discord.gg/KNm5Epj) community in the world.
+😎 I am a **Moderator** on the Largest [TensorFlow Discord](https://discord.gg/KNm5Epj) community in the world.
 
 ## Careers
 - `2015.07 ~ 2019.02` 🤩 : Serving a Minecraft server platform, as known as [**Avis Games**](https://namu.wiki/w/아르카%20네트워크/아비스%20게임즈?rev=106) during my teenage years for fun.
@@ -33,6 +33,7 @@
 
 ## Toys
 - `2022.06 ~ 2023.05`: [gato](https://github.com/OrigamiDream/gato) - Unofficial Gato: A Generalist Agent
+- `2026.12 ~ Present`: [Cascanto](https://github.com/OrigamiDream/Cascanto) - Native MIDI player, editor, and visualizer for macOS
 - `2022.05 ~ Present`: [homebridge-coway](https://github.com/OrigamiDream/homebridge-coway) - Homebridge plugin for Coway purifier devices
 - `2021.01 ~ Present`: [homebridge-daelim-smarthome](https://github.com/OrigamiDream/homebridge-daelim-smarthome) - Unified Homebridge plugin for DL E&C buildings
 - `2019.11 ~ 2023.10`: [Naver-Dark](https://github.com/DarkenPages/Naver-Dark) - Dark mode for NAVER
